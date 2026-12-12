@@ -12,7 +12,7 @@ const options = { debug: false };
 const wasi = new WASI(args, env, fds, options);
 
 const instance_exports = {};
-const { instance } = await WebAssembly.instantiateStreaming(fetch("app.c97e0fae.wasm"), {
+const { instance } = await WebAssembly.instantiateStreaming(fetch("app.39e16d90.wasm"), {
   wasi_snapshot_preview1: wasi.wasiImport,
   ghc_wasm_jsffi: ghc_wasm_jsffi(instance_exports),
 });
